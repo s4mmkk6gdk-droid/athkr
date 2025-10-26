@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Morning & Evening Remembrance</title>
+<style>
+  body { font-family: Arial, sans-serif; text-align: center; background: #f0f0f0; margin: 0; padding: 0; }
+  .dhikr-page { display: none; padding: 50px; font-size: 28px; color: darkblue; height: 100vh; }
+  button { padding: 15px 30px; font-size: 18px; cursor: pointer; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<div id="dhikr1" class="dhikr-page">
+  Subhan Allah
+  <br>
+  <button onclick="nextDhikr(2)">Next</button>
+</div>
+
+<div id="dhikr2" class="dhikr-page">
+  Alhamdulillah
+  <br>
+  <button onclick="nextDhikr(3)">Next</button>
+</div>
+
+<div id="dhikr3" class="dhikr-page">
+  Allahu Akbar
+  <br>
+  <button onclick="nextDhikr(4)">Next</button>
+</div>
+
+<div id="dhikr4" class="dhikr-page">
+  La ilaha illallah
+  <br>
+  <button onclick="nextDhikr(5)">Next</button>
+</div>
+
+<div id="dhikr5" class="dhikr-page">
+  Astaghfirullah
+  <br>
+  <button onclick="nextDhikr(1)">Restart</button>
+</div>
+
+<script>
+function nextDhikr(number) {
+  const pages = document.querySelectorAll('.dhikr-page');
+  pages.forEach(p => p.style.display = 'none');
+  document.getElementById('dhikr' + number).style.display = 'block';
+}
+
+// Start with the first dhikr
+nextDhikr(1);
+</script>
+
+</body>
+</html>
